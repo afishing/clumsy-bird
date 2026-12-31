@@ -9,6 +9,10 @@ Play online at http://ellisonleao.github.io/clumsy-bird/
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/ellisonleao/clumsy-bird/tree/gh-pages)
 
+## Recent runs in this fork
+
+After a round, the results strip shows the best and average step count across the last ten runs, plus a target one step beyond that best. It stays out of the way during play. History stays in the current browser and falls back to memory when local storage is unavailable. The original all-time best is kept separately.
+
 ## Running Locally
 
 - Install [Node](http://nodejs.org/download/) and [Grunt](http://gruntjs.com/)
