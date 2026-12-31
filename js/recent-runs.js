@@ -39,11 +39,15 @@
     // Register before game.onload constructs the screens.
     function afterReset(screen, callback) {
         var reset = screen.prototype.onResetEvent;
-        screen.prototype.onResetEvent = function () {
-            var result = reset.apply(this, arguments);
-            callback();
-            return result;
-        };
+        // melonJS makes screen methods read-only but configurable.
+        Object.defineProperty(screen.prototype, 'onResetEvent', {
+            configurable: true,
+            value: function () {
+                var result = reset.apply(this, arguments);
+                callback();
+                return result;
+            }
+        });
     }
 
     afterReset(game.GameOverScreen, record);
