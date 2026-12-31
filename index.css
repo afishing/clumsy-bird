@@ -55,3 +55,22 @@ body {
   position: absolute;
   left:23%;
 }
+
+#recent-runs {
+    position: fixed;
+    top: 8px;
+    top: calc(8px + env(safe-area-inset-top));
+    left: 50%;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+    width: max-content;
+    max-width: 95vw;
+    padding: 6px 12px;
+    border-radius: 12px;
+    background: rgba(15, 41, 52, .9);
+    color: #fff;
+    font: 600 14px/1.35 system-ui, sans-serif;
+    text-align: center;
+    pointer-events: none;
+    z-index: 20;
+}
